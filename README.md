@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/readme-hero.svg" alt="Gmail Doctor" width="560" />
-
 # Gmail Doctor
 
 **Find practical help for Gmail problems — and check your settings if you still have access.**
